@@ -1,0 +1,284 @@
+{
+  "records": 1338,
+  "descriptive_statistics": {
+    "age": {
+      "count": 1338.0,
+      "mean": 39.20702541106129,
+      "std": 14.049960379216154,
+      "min": 18.0,
+      "25%": 27.0,
+      "50%": 39.0,
+      "75%": 51.0,
+      "max": 64.0
+    },
+    "bmi": {
+      "count": 1338.0,
+      "mean": 30.66339686098655,
+      "std": 6.098186911679014,
+      "min": 15.96,
+      "25%": 26.29625,
+      "50%": 30.4,
+      "75%": 34.69375,
+      "max": 53.13
+    },
+    "children": {
+      "count": 1338.0,
+      "mean": 1.0949177877429,
+      "std": 1.205492739781914,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 1.0,
+      "75%": 2.0,
+      "max": 5.0
+    },
+    "charges_inr": {
+      "count": 1338.0,
+      "mean": 13270.422265141257,
+      "std": 12110.011236694001,
+      "min": 1121.8739,
+      "25%": 4740.28715,
+      "50%": 9382.033,
+      "75%": 16639.912515,
+      "max": 63770.42801
+    }
+  },
+  "categorical_counts": {
+    "sex": {
+      "female": 662,
+      "male": 676
+    },
+    "smoker": {
+      "no": 1064,
+      "yes": 274
+    },
+    "region": {
+      "northeast": 324,
+      "northwest": 325,
+      "southeast": 364,
+      "southwest": 325
+    },
+    "children": {
+      "0": 574,
+      "1": 324,
+      "2": 240,
+      "3": 157,
+      "4": 25,
+      "5": 18
+    },
+    "age_group": {
+      "18-29": 417,
+      "30-39": 257,
+      "40-49": 279,
+      "50-59": 271,
+      "60+": 114
+    },
+    "bmi_category": {
+      "18.5-<25": 225,
+      "25-<30": 386,
+      "30+": 707,
+      "<18.5": 20
+    }
+  },
+  "correlations": [
+    {
+      "predictor": "age",
+      "outcome": "charges_inr",
+      "method": "pearson",
+      "n": 1338,
+      "coefficient": 0.29900819333064754,
+      "p_value": 4.886693331718663e-29,
+      "ci_95": [
+        0.2494129925622812,
+        0.3470389943606808
+      ],
+      "p_value_bh": 1.4660079995155988e-28
+    },
+    {
+      "predictor": "age",
+      "outcome": "charges_inr",
+      "method": "spearman",
+      "n": 1338,
+      "coefficient": 0.5343921337718459,
+      "p_value": 1.130692027803595e-99,
+      "ci_95": null,
+      "p_value_bh": 3.392076083410785e-99
+    },
+    {
+      "predictor": "bmi",
+      "outcome": "charges_inr",
+      "method": "pearson",
+      "n": 1338,
+      "coefficient": 0.1983409688336288,
+      "p_value": 2.4590855351168107e-13,
+      "ci_95": [
+        0.14630420636639752,
+        0.2492831201221421
+      ],
+      "p_value_bh": 3.688628302675216e-13
+    },
+    {
+      "predictor": "bmi",
+      "outcome": "charges_inr",
+      "method": "spearman",
+      "n": 1338,
+      "coefficient": 0.11939590358331145,
+      "p_value": 1.1926059544526887e-05,
+      "ci_95": null,
+      "p_value_bh": 1.1926059544526887e-05
+    },
+    {
+      "predictor": "children",
+      "outcome": "charges_inr",
+      "method": "pearson",
+      "n": 1338,
+      "coefficient": 0.0679982268479048,
+      "p_value": 0.01285212852013663,
+      "ci_95": [
+        0.014459019237992806,
+        0.12114864103812917
+      ],
+      "p_value_bh": 0.01285212852013663
+    },
+    {
+      "predictor": "children",
+      "outcome": "charges_inr",
+      "method": "spearman",
+      "n": 1338,
+      "coefficient": 0.13333894319168216,
+      "p_value": 9.846806132997314e-07,
+      "ci_95": null,
+      "p_value_bh": 1.4770209199495972e-06
+    }
+  ],
+  "group_tests": [
+    {
+      "test": "Welch independent-samples t-test",
+      "variable": "sex",
+      "comparison": "male minus female",
+      "group_a": "male",
+      "group_b": "female",
+      "n_a": 676,
+      "n_b": 662,
+      "mean_a": 13956.751177721893,
+      "mean_b": 12569.578843835347,
+      "estimate": 1387.1723338865468,
+      "estimate_label": "mean difference (A minus B), INR",
+      "ci_95_low": 91.85534882459115,
+      "ci_95_high": 2682.4893189485024,
+      "statistic": 2.1008878232359565,
+      "df": 1313.3603241976625,
+      "p_value": 0.03584101495601666,
+      "effect_size": 0.11469311023475946,
+      "effect_size_name": "Cohen's d (pooled SD)",
+      "p_value_bh": 0.03584101495601666
+    },
+    {
+      "test": "Welch independent-samples t-test",
+      "variable": "smoker",
+      "comparison": "yes minus no",
+      "group_a": "yes",
+      "group_b": "no",
+      "n_a": 274,
+      "n_b": 1064,
+      "mean_a": 32050.23183153284,
+      "mean_b": 8434.268297856204,
+      "estimate": 23615.963533676637,
+      "estimate_label": "mean difference (A minus B), INR",
+      "ci_95_low": 22197.212534003982,
+      "ci_95_high": 25034.71453334929,
+      "statistic": 32.751887766341824,
+      "df": 311.85112492054634,
+      "p_value": 5.889464446716999e-103,
+      "effect_size": 3.161349400737785,
+      "effect_size_name": "Cohen's d (pooled SD)",
+      "p_value_bh": 1.1778928893433997e-102
+    },
+    {
+      "test": "Kruskal-Wallis H test",
+      "variable": "region",
+      "comparison": "all observed groups",
+      "groups": {
+        "northeast": 324,
+        "northwest": 325,
+        "southeast": 364,
+        "southwest": 325
+      },
+      "statistic": 4.734181215658743,
+      "df": 3,
+      "p_value": 0.19232908072121002,
+      "effect_size": 0.0012999859187846647,
+      "effect_size_name": "epsilon-squared (rank-based omnibus)",
+      "p_value_bh": 0.19232908072121002
+    },
+    {
+      "test": "Kruskal-Wallis H test",
+      "variable": "children",
+      "comparison": "all observed groups",
+      "groups": {
+        "0": 574,
+        "1": 324,
+        "2": 240,
+        "3": 157,
+        "4": 25,
+        "5": 18
+      },
+      "statistic": 29.487065628030848,
+      "df": 5,
+      "p_value": 1.8604847983610864e-05,
+      "effect_size": 0.018383682903927064,
+      "effect_size_name": "epsilon-squared (rank-based omnibus)",
+      "p_value_bh": 3.720969596722173e-05
+    },
+    {
+      "test": "Kruskal-Wallis H test",
+      "variable": "bmi_category",
+      "comparison": "all observed groups",
+      "groups": {
+        "18.5-<25": 225,
+        "25-<30": 386,
+        "30+": 707,
+        "<18.5": 20
+      },
+      "statistic": 16.683467317325523,
+      "df": 3,
+      "p_value": 0.0008209733417514505,
+      "effect_size": 0.010257471752118084,
+      "effect_size_name": "epsilon-squared (rank-based omnibus)",
+      "p_value_bh": 0.0010946311223352673
+    },
+    {
+      "test": "Kruskal-Wallis H test",
+      "variable": "age_group",
+      "comparison": "all observed groups",
+      "groups": {
+        "18-29": 417,
+        "30-39": 257,
+        "40-49": 279,
+        "50-59": 271,
+        "60+": 114
+      },
+      "statistic": 365.21849708138217,
+      "df": 4,
+      "p_value": 9.072052763740858e-78,
+      "effect_size": 0.2709816182155905,
+      "effect_size_name": "epsilon-squared (rank-based omnibus)",
+      "p_value_bh": 3.628821105496343e-77
+    }
+  ],
+  "multivariable_ols_hc3": {
+    "n": 1338,
+    "predictor_terms_including_intercept": 9,
+    "r_squared": 0.7509130345985205,
+    "adjusted_r_squared": 0.7494136397729285,
+    "residual_rmse_inr": 6041.679651174452,
+    "covariance": "HC3 heteroskedasticity-robust",
+    "outcome_scale": "original INR scale",
+    "categorical_reference_levels": {
+      "sex": "female",
+      "smoker": "no",
+      "region": "northeast"
+    }
+  },
+  "interpretation": "Observational associations only; results do not establish causation.",
+  "multiple_testing": "Benjamini-Hochberg false-discovery-rate correction applied within correlation, Welch-test, Kruskal-Wallis, and regression coefficient families."
+}

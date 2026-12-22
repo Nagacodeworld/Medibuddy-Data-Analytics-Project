@@ -1,0 +1,188 @@
+{
+  "records": 1338,
+  "charge_summary_inr": {
+    "mean": 13270.422265141257,
+    "median": 9382.033,
+    "min": 1121.8739,
+    "max": 63770.42801,
+    "std": 12110.011236694001
+  },
+  "by_sex": [
+    {
+      "sex": "female",
+      "count": 662,
+      "mean": 12569.578843835347,
+      "median": 9412.9625,
+      "minimum": 1607.5101,
+      "maximum": 63770.42801,
+      "std": 11128.703800915433
+    },
+    {
+      "sex": "male",
+      "count": 676,
+      "mean": 13956.751177721893,
+      "median": 9369.61575,
+      "minimum": 1121.8739,
+      "maximum": 62592.87309,
+      "std": 12971.025915023056
+    }
+  ],
+  "by_region": [
+    {
+      "region": "northeast",
+      "count": 324,
+      "mean": 13406.384516385804,
+      "median": 10057.652025,
+      "minimum": 1694.7964,
+      "maximum": 58571.07448,
+      "std": 11255.803065578464
+    },
+    {
+      "region": "northwest",
+      "count": 325,
+      "mean": 12417.575373969232,
+      "median": 8965.79575,
+      "minimum": 1621.3402,
+      "maximum": 60021.39897,
+      "std": 11072.276927579975
+    },
+    {
+      "region": "southeast",
+      "count": 364,
+      "mean": 14735.41143760989,
+      "median": 9294.131949999999,
+      "minimum": 1121.8739,
+      "maximum": 63770.42801,
+      "std": 13971.098588991747
+    },
+    {
+      "region": "southwest",
+      "count": 325,
+      "mean": 12346.937377292308,
+      "median": 8798.593,
+      "minimum": 1241.565,
+      "maximum": 52590.82939,
+      "std": 11557.179100748781
+    }
+  ],
+  "by_children": [
+    {
+      "children": 0,
+      "count": 574,
+      "mean": 12365.975601635888,
+      "median": 9856.9519,
+      "minimum": 1121.8739,
+      "maximum": 63770.42801,
+      "std": 12023.293942169827
+    },
+    {
+      "children": 1,
+      "count": 324,
+      "mean": 12731.171831635802,
+      "median": 8483.870149999999,
+      "minimum": 1711.0268,
+      "maximum": 58571.07448,
+      "std": 11823.631451451856
+    },
+    {
+      "children": 2,
+      "count": 240,
+      "mean": 15073.563733958332,
+      "median": 9264.97915,
+      "minimum": 2304.0022,
+      "maximum": 49577.6624,
+      "std": 12891.368346559486
+    },
+    {
+      "children": 3,
+      "count": 157,
+      "mean": 15355.318366815285,
+      "median": 10600.5483,
+      "minimum": 3443.064,
+      "maximum": 60021.39897,
+      "std": 12330.869483978391
+    },
+    {
+      "children": 4,
+      "count": 25,
+      "mean": 13850.6563112,
+      "median": 11033.6617,
+      "minimum": 4504.6624,
+      "maximum": 40182.246,
+      "std": 9139.223321389973
+    },
+    {
+      "children": 5,
+      "count": 18,
+      "mean": 8786.035247222222,
+      "median": 8589.56505,
+      "minimum": 4687.797,
+      "maximum": 19023.26,
+      "std": 3808.435524508405
+    }
+  ],
+  "by_smoker": [
+    {
+      "smoker": "no",
+      "count": 1064,
+      "mean": 8434.268297856202,
+      "median": 7345.4053,
+      "minimum": 1121.8739,
+      "maximum": 36910.60803,
+      "std": 5993.781819194935
+    },
+    {
+      "smoker": "yes",
+      "count": 274,
+      "mean": 32050.23183153285,
+      "median": 34456.348450000005,
+      "minimum": 12829.4551,
+      "maximum": 63770.42801,
+      "std": 11541.547175589123
+    }
+  ],
+  "by_bmi_category": [
+    {
+      "bmi_category": "18.5-<25",
+      "count": 225,
+      "mean": 10409.337708977777,
+      "median": 8603.8234,
+      "minimum": 1121.8739,
+      "maximum": 35069.37452,
+      "std": 7505.5813138673275
+    },
+    {
+      "bmi_category": "25-<30",
+      "count": 386,
+      "mean": 10987.509891318652,
+      "median": 8659.378,
+      "minimum": 1252.407,
+      "maximum": 38245.59327,
+      "std": 8039.455318076185
+    },
+    {
+      "bmi_category": "30+",
+      "count": 707,
+      "mean": 15552.335468868458,
+      "median": 9964.06,
+      "minimum": 1131.5066,
+      "maximum": 63770.42801,
+      "std": 14552.321381599628
+    },
+    {
+      "bmi_category": "<18.5",
+      "count": 20,
+      "mean": 8852.200585,
+      "median": 6759.2624749999995,
+      "minimum": 1621.3402,
+      "maximum": 32734.1863,
+      "std": 7735.038364002644
+    }
+  ],
+  "correlation": {
+    "pearson_age_charges": 0.299008193330648,
+    "pearson_bmi_charges": 0.19834096883362912,
+    "spearman_bmi_charges": 0.11939590358331145
+  },
+  "interpretation_scope": "Descriptive EDA only; no statistical significance or causal effect is established."
+}

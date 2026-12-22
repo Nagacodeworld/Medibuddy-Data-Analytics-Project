@@ -1,0 +1,80 @@
+{
+  "target": "charges_inr",
+  "features": [
+    "age",
+    "bmi",
+    "children",
+    "sex",
+    "smoker",
+    "region"
+  ],
+  "train_test_split": {
+    "test_size": 0.2,
+    "random_state": 42,
+    "train_rows": 1070,
+    "test_rows": 268
+  },
+  "cv": {
+    "method": "5-fold shuffled KFold",
+    "random_state": 42,
+    "selection_metric": "MAE",
+    "selection_used_test": false
+  },
+  "best_model": "Gradient Boosting",
+  "unavailable_models": {
+    "XGBoost": "XGBoostError: Error message(s): ['[WinError 4551] An Application Control policy has blocked this file']"
+  },
+  "best_params": {
+    "model__n_estimators": 250,
+    "model__min_samples_leaf": 6,
+    "model__max_depth": 3,
+    "model__loss": "huber",
+    "model__learning_rate": 0.06
+  },
+  "best_test_metrics": {
+    "test_mae_inr": 1517.886736256186,
+    "test_mse_inr2": 19271313.968312673,
+    "test_rmse_inr": 4389.910473838011,
+    "test_r2": 0.8758681389333358
+  },
+  "test_residual_summary": {
+    "mean_residual_inr": 946.7422965736893,
+    "median_absolute_error_inr": 312.0923761904478,
+    "p90_absolute_error_inr": 1120.385620566427,
+    "residual_sd_inr": 4294.6260827531505
+  },
+  "model_artifact": "models\\best_model.joblib",
+  "full_preprocessing_pipeline_included_in_model_artifact": true,
+  "feature_importance": [
+    {
+      "feature": "smoker",
+      "permutation_importance_mean": 7231.790641673353,
+      "permutation_importance_std": 493.1909459256421
+    },
+    {
+      "feature": "age",
+      "permutation_importance_mean": 3578.019983512068,
+      "permutation_importance_std": 81.00862694711006
+    },
+    {
+      "feature": "bmi",
+      "permutation_importance_mean": 1867.0010244179437,
+      "permutation_importance_std": 146.1570904864944
+    },
+    {
+      "feature": "children",
+      "permutation_importance_mean": 442.6535844295489,
+      "permutation_importance_std": 26.280888507133238
+    },
+    {
+      "feature": "region",
+      "permutation_importance_mean": 99.28679803184461,
+      "permutation_importance_std": 8.84459593444665
+    },
+    {
+      "feature": "sex",
+      "permutation_importance_mean": 97.27939743843392,
+      "permutation_importance_std": 9.085106264204745
+    }
+  ]
+}

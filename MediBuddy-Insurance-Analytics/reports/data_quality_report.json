@@ -1,0 +1,157 @@
+{
+  "sources": {
+    "personal_rows": 1338,
+    "price_rows": 1338
+  },
+  "integration": {
+    "key": "policy_no",
+    "validation": "one_to_one",
+    "matched_keys": 1338,
+    "unmatched_keys": 0,
+    "merged_rows": 1338
+  },
+  "cleaning": {
+    "exact_duplicate_rows_removed": 0,
+    "personal_exact_duplicates_removed": 0,
+    "price_exact_duplicates_removed": 0,
+    "column_standardization": "lowercase snake_case",
+    "categorical_standardization": "trim whitespace and lowercase values",
+    "imputation": "none; required missing values raise an error",
+    "outlier_removal": "none"
+  },
+  "validation": {
+    "missing_by_column": {
+      "policy_no": 0,
+      "age": 0,
+      "sex": 0,
+      "bmi": 0,
+      "children": 0,
+      "smoker": 0,
+      "region": 0,
+      "charges_inr": 0
+    },
+    "numeric_validation": {
+      "age": {
+        "observed_min": 18.0,
+        "observed_max": 64.0,
+        "validation_range": [
+          18,
+          100
+        ],
+        "invalid_count": 0
+      },
+      "bmi": {
+        "observed_min": 15.96,
+        "observed_max": 53.13,
+        "validation_range": [
+          0.01,
+          100
+        ],
+        "invalid_count": 0
+      },
+      "children": {
+        "observed_min": 0.0,
+        "observed_max": 5.0,
+        "validation_range": [
+          0,
+          30
+        ],
+        "invalid_count": 0
+      },
+      "charges_inr": {
+        "observed_min": 1121.8739,
+        "observed_max": 63770.42801,
+        "validation_range": [
+          0,
+          null
+        ],
+        "invalid_count": 0
+      }
+    },
+    "categorical_validation": {
+      "sex": {
+        "observed_values": [
+          "female",
+          "male"
+        ],
+        "allowed_values": [
+          "female",
+          "male"
+        ],
+        "invalid_values": []
+      },
+      "smoker": {
+        "observed_values": [
+          "no",
+          "yes"
+        ],
+        "allowed_values": [
+          "no",
+          "yes"
+        ],
+        "invalid_values": []
+      },
+      "region": {
+        "observed_values": [
+          "northeast",
+          "northwest",
+          "southeast",
+          "southwest"
+        ],
+        "allowed_values": [
+          "northeast",
+          "northwest",
+          "southeast",
+          "southwest"
+        ],
+        "invalid_values": []
+      }
+    }
+  },
+  "outliers": {
+    "age": {
+      "method": "1.5 x IQR fences",
+      "q1": 27.0,
+      "q3": 51.0,
+      "lower_fence": -9.0,
+      "upper_fence": 87.0,
+      "flagged_count": 0,
+      "removed_count": 0
+    },
+    "bmi": {
+      "method": "1.5 x IQR fences",
+      "q1": 26.29625,
+      "q3": 34.69375,
+      "lower_fence": 13.7,
+      "upper_fence": 47.290000000000006,
+      "flagged_count": 9,
+      "removed_count": 0
+    },
+    "charges_inr": {
+      "method": "1.5 x IQR fences",
+      "q1": 4740.28715,
+      "q3": 16639.912515,
+      "lower_fence": -13109.1508975,
+      "upper_fence": 34489.350562499996,
+      "flagged_count": 139,
+      "removed_count": 0
+    }
+  },
+  "derived_categories": {
+    "age_group_counts": {
+      "18-29": 417,
+      "30-39": 257,
+      "40-49": 279,
+      "50-59": 271,
+      "60+": 114
+    },
+    "bmi_category_counts": {
+      "<18.5": 20,
+      "18.5-<25": 225,
+      "25-<30": 386,
+      "30+": 707
+    }
+  },
+  "output": "data\\processed\\medibuddy_cleaned.csv",
+  "target_semantics": "The source label charges in INR does not define premium versus claim versus other expenditure."
+}
